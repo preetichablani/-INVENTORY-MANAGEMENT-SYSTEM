@@ -54,8 +54,11 @@ The system uses Python for application logic and MySQL for reliable data storage
 - Multi-user access management.
 
 ## 👩‍💻 Developer
+
 Preeti Chablani
+
 BCA 5th Semester
+
 **Developed as a Python and MySQL project.**
 
 ---
